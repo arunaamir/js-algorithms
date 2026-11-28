@@ -28,3 +28,11 @@ test("Должна вернуть true для точного совпадени�
 test("Должна выбросить TypeError если первый аргумент не строка", () => {
   expect(() => startsWith(123, "hello")).toThrow(TypeError);
 });
+
+test("Должна вернуть true при наличии совпадения в начале и в середине", () => {
+  expect(startsWith("hellohello", "hel")).toBe(true);
+});
+
+test("Должна вернуть false при наличии совпадения не в начале", () => {
+  expect(startsWith("hello", "ell")).toBe(false);
+});
