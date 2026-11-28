@@ -17,7 +17,7 @@ export function repeat(str, count) {
 
   let result = "";
   let i = 0;
-  let total = Math.floor(count);
+  const total = Math.floor(count);
 
   while (i < total) {
     result += str;
