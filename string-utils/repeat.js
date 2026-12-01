@@ -1,3 +1,16 @@
+/**
+ * Повторяет строку str указанное количество раз.
+ *
+ * @param {string} str — строка для повторения
+ * @param {number} count — количество повторений
+ * @returns {string} — строка, повторённая count раз
+ * @throws {TypeError} — если str не строка или count не число (кроме undefined)
+ * @throws {RangeError} — если count меньше 0
+ *
+ * @example
+ *   repeat('ab', 3); // 'ababab'
+ *   repeat('a', 2.7); // 'aa'
+ */
 export function repeat(str, count) {
   if (typeof str !== "string") {
     throw new TypeError("Первый аргумент должен быть строкой");
